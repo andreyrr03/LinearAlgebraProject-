@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Output folders
+output/
+demo_resultados/
+resultados_transformaciones/
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE specific
+.vscode/
+.idea/
